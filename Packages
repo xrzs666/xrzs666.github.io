@@ -1,18 +1,18 @@
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
-Version: 1.5-1
+Version: 2.0-1
 Architecture: iphoneos-arm64e
-Description: Apple Music、KA Music 与 Coda 悬浮歌词。修复星号播放器识别，适配 Coda 实时歌词与时间轴、分语种校时、逐字渐变、满宽和触摸穿透。
+Description: QQ 音乐逐字唱完保持全亮，等下一句开始再切换。新增 QQ 与网易云社区逐字库、酷狗同步歌词，保留五款播放器独立校时。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
-Installed-Size: 892
-Filename: ./debs/com.xrzs.lyricshome_1.5-1_iphoneos-arm64e.deb
-Size: 327824
-MD5sum: 387164b4cff2c5299a73fe99d8a7016c
-SHA1: 69e503810506ecd77a8b6ebf629e4323a5b5f7f8
-SHA256: db31a06a01245b992a588f5deed1bba2bb03f590caaa3fa156328e075b963e1c
+Installed-Size: 1201
+Filename: ./debs/com.xrzs.lyricshome_2.0-1_iphoneos-arm64e.deb
+Size: 475842
+MD5sum: b52a94941690875778808386eb157745
+SHA1: 5fd1f3df373800daf9cff4e4ea94be142a230bd2
+SHA256: 569ddddf7e8c9debd3a42e370f05512acb7f0d06460c4b848f330e54b25002e3
 
 Package: com.xrzs.controlcenteroffset
 Name: ControlCenterOffset
