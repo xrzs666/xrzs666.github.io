@@ -34,7 +34,7 @@ SHA256: b1b37a6439cdd5abcad61041569e8168a031d854567707b29069e1fba2120971
 
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
-Version: 1.0-1
+Version: 1.0-2
 Architecture: iphoneos-arm64e
 Description: 亮屏时把手机屏幕朝下扣在桌面上自动锁屏，拿起不触发。在「设置」中可随时关闭。
 Author: A心如止水
@@ -42,11 +42,11 @@ Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Installed-Size: 342
-Filename: ./debs/com.xrzs.facedownlock_1.0-1_iphoneos-arm64e.deb
-Size: 35388
-MD5sum: ec0f4c6682ff01fbcea5cd2f31b65a62
-SHA1: 80546fd66d5318ba07a0a71fe873637836a5081d
-SHA256: 5e6f01e306e68f2a3526543fbe34dcc0eb22694fdea70f459adba011630cbc54
+Filename: ./debs/com.xrzs.facedownlock_1.0-2_iphoneos-arm64e.deb
+Size: 35390
+MD5sum: b2c7e896046ae95fb0fb98d8886edbaa
+SHA1: 23ff553e9a84f11e459f149f57282e51a38dff99
+SHA256: 31674f143d0811c26c2936d32ec08554827e607c5d27a3ad04f75b36867025d0
 
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
