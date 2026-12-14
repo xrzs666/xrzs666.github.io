@@ -1,18 +1,18 @@
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
-Version: 2.0-1
+Version: 2.1-1
 Architecture: iphoneos-arm64e
-Description: QQ 音乐逐字唱完保持全亮，等下一句开始再切换。新增 QQ 与网易云社区逐字库、酷狗同步歌词，保留五款播放器独立校时。
+Description: iOS 16–17 桌面歌词。适配主屏场景切换及当前曲目读取，保留逐字渐变、下一句、QQ 多源匹配和五款播放器独立校时。需要支持加载桌面插件的环境。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
-Installed-Size: 1201
-Filename: ./debs/com.xrzs.lyricshome_2.0-1_iphoneos-arm64e.deb
-Size: 475842
-MD5sum: b52a94941690875778808386eb157745
-SHA1: 5fd1f3df373800daf9cff4e4ea94be142a230bd2
-SHA256: 569ddddf7e8c9debd3a42e370f05512acb7f0d06460c4b848f330e54b25002e3
+Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 1233
+Filename: ./debs/com.xrzs.lyricshome_2.1-1_iphoneos-arm64e.deb
+Size: 496536
+MD5sum: 126f6cfffa6b8c5bb8de977ad5cad10d
+SHA1: 66c8538c0b44e8f1f92c29d8c326a841d825acdf
+SHA256: 7afe86a9a7cc8a026f29f5418c32be4a47552dccf5140905810da6ebdeb3ee46
 
 Package: com.xrzs.controlcenteroffset
 Name: ControlCenterOffset
