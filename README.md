@@ -2,9 +2,9 @@
 
 RootHide 隐根插件源 · `iphoneos-arm64e`
 
-**软件源：[https://mylovefyy6666-beep.github.io/xrzs/](https://mylovefyy6666-beep.github.io/xrzs/)**
+**软件源：[https://xrzs666.github.io/](https://xrzs666.github.io/)**
 
-用 iPhone 打开上面的链接，点「添加到 Sileo」，或在 Sileo → 软件源 →「＋」中粘贴完整地址（包括 `/xrzs/`）。
+用 iPhone 打开上面的链接，点「添加到 Sileo」，或在 Sileo → 软件源 →「＋」中粘贴上面的完整地址。
 
 | 插件 | 版本 | 包内系统要求 |
 | --- | --- | --- |
