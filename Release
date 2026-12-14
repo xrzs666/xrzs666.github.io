@@ -1,8 +1,27 @@
-Origin:                wkk's 🏠
-Label:                wkk's 🏠
+Origin: A心如止水
+Label: A心如止水
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64e
 Components: main
-Description: QQ1772773799
+Description: A心如止水 · RootHide 隐根插件
+Date: Mon, 14 Dec 2026 00:13:44 GMT
+MD5Sum:
+ 41daf66c0cd6aae1c0f25a501f98c4ef 2719 Packages
+ 4f7181d78a9bb9c5d3d2d7cbfc9b1721 1436 Packages.bz2
+ b76eda5b7f29e55542bd5cbd222efe2b 1312 Packages.xz
+ 99f66d8b15fa2a8b884991a1a43e32f7 1368 Packages.gz
+ f3c39377a2b374f070b52e0c4f8d9cac 1381 Packages.zst
+SHA256:
+ 3284b822eaf1707b908c3e26e4fc87c7a494f65829360d1f8ad847151c43a3d4 2719 Packages
+ 6995338096bf75b9e5fb304db6b54f3f1288ee28705cfb9749001b831901aaee 1436 Packages.bz2
+ b5cd476287b9d4b8ca451149010a34a2c03ede8666443eca2f5fdb288ef54ba3 1312 Packages.xz
+ 0cd6fc0356d8f00823bc4dc011c2d79895da93af3c29dcd6f3b5543db0521921 1368 Packages.gz
+ c47ba70007e1e4662bdf6b1467298718184ab0f881a1e3b99e47c593ea750691 1381 Packages.zst
+SHA512:
+ b191ae46348724b09a6606aa05873f52d1372804bb04600c3a4c974c405fd58a1ef00bf523c2e23fac55f0e8d6ee7df085eed4600866bac6a30727d997a02af7 2719 Packages
+ 9652caf8196dd6fb9e2c837dd2663a3798d93c7045aa09462d13e0fd974f9d6fa46159ca627365adffc9e950ea8b473d3658b8b496a556cc9f4753ba398aae22 1436 Packages.bz2
+ 79682fb5833d7e6f7780b926463ff5c43011b58f7ea547c2f5b78a28608ee80cad26b7ebb3969dbf5e94337981044fe2a04814b83180a2e905f281a72dd2c89e 1312 Packages.xz
+ 6a0991899b8adf5db06cf3d058953e0fd0ce6d7a963ddaff693c008e7b4f53ebc2967a0d8e3ae531fcbc1387c6dd9603a2bcbe8c8a9b03672cc1f6548a3a2161 1368 Packages.gz
+ fc5f8d479bbae12f15694d58c34746f57088f33221d0e60949cef9f2dc22555baf7624b0fd3ffbe971797dd099eac9f57e81be61036dacb6e4151fa4f376a85c 1381 Packages.zst
