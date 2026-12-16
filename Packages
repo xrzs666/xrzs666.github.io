@@ -1,24 +1,24 @@
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
-Version: 2.4-2
+Version: 2.5-1
 Architecture: iphoneos-arm64e
-Description: iOS 16–17 桌面歌词。修订弦波 432 跨应用显示、前后台判断和歌词交接诊断。可与弦波 1.2.2 配合使用。
+Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Installed-Size: 1439
-Filename: ./debs/com.xrzs.lyricshome_2.4-2_iphoneos-arm64e.deb
-Size: 620692
-MD5sum: c1a4d13c64d0c63edd9e466dc10bb2d1
-SHA1: 95006cb4976f29fe34a71cf5c70c90721147de4b
-SHA256: 21c9719ba4aa062031a4f5add1b6d6af921f92395596af980fe3e6546f60c378
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 1471
+Filename: ./debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64e.deb
+Size: 626366
+MD5sum: 0035e1e81140d37e17e4445fe2a7b148
+SHA1: b8a4ab736dd1d7b5754796d73bc27a41e8338b3a
+SHA256: 6690e02ab801e5a67736554dbd3f3aefa5c21ccbbf1369fb9bbc90feeb02e24d
 
 Package: com.xrzs.controlcenteroffset
 Name: ControlCenterOffset
-Version: 2.4-1
+Version: 2.5-1
 Architecture: iphoneos-arm64e
-Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iOS 16–17 的 iPhone 可恢复顶部状态栏，并单独开启横屏防遮挡。
+Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iPhone 可独立开启「恢复顶部状态栏」和「横屏防遮挡」。
 Maintainer: A心如止水
 Author: A心如止水
 Section: Tweaks
@@ -26,11 +26,11 @@ Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), 
 Conflicts: com.wkk.controlcenteroffset
 Replaces: com.wkk.controlcenteroffset
 Installed-Size: 443
-Filename: ./debs/com.xrzs.controlcenteroffset_2.4-1_iphoneos-arm64e.deb
-Size: 93424
-MD5sum: 05c4566ee94d65de503fa2eded187b8e
-SHA1: dda4371f3842c4668253deaa53135fd7d4d44f7b
-SHA256: 3174e07cf2e2af98f295084ef51d6c56a9d1f18bef2a32df816c181f02813b04
+Filename: ./debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb
+Size: 93476
+MD5sum: f0fe42185443cfa20644e0e8e49d84f0
+SHA1: 58e2e885ef464b7c1031402eb5e2af932cd1ece0
+SHA256: 77012ea565b11285127efed7310e88246df26cb7d1fc0c76ec62c98295cb16bd
 
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
@@ -50,19 +50,35 @@ SHA256: 1a6599671a8918c03f7243f11d12b691b171a2fdd8dda49d8e822d4905fb3b19
 
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
-Version: 1.1-1
+Version: 1.2-1
 Architecture: iphoneos-arm64e
-Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 16–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
+Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 15–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 376
+Filename: ./debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb
+Size: 45212
+MD5sum: edb193ad4f6dd87dd8f7d0d2277f542f
+SHA1: f20a9643f94a22dcf5f5100384984f26742f9b78
+SHA256: 66ae2d0b4d81838148458e1a3d9e56a4efacd01760e4268b5728373f69ab942e
+
+Package: com.xrzs.lyricshome
+Name: 苹果音乐桌面歌词
+Version: 2.4-2
+Architecture: iphoneos-arm64e
+Description: iOS 16–17 桌面歌词。修订弦波 432 跨应用显示、前后台判断和歌词交接诊断。可与弦波 1.2.2 配合使用。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Installed-Size: 376
-Filename: ./debs/com.xrzs.gameswipeguard_1.1-1_iphoneos-arm64e.deb
-Size: 45128
-MD5sum: fbe1b18d514b62f90665b9d6fe4fe465
-SHA1: faf4e964cca1cca3f8b312df3962c4ca788f1a17
-SHA256: 955a1689d51d164e9ea643f2db47e314f06e05d81e7ee38c9616f5b81d5f318b
+Installed-Size: 1439
+Filename: ./debs/com.xrzs.lyricshome_2.4-2_iphoneos-arm64e.deb
+Size: 620692
+MD5sum: c1a4d13c64d0c63edd9e466dc10bb2d1
+SHA1: 95006cb4976f29fe34a71cf5c70c90721147de4b
+SHA256: 21c9719ba4aa062031a4f5add1b6d6af921f92395596af980fe3e6546f60c378
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
@@ -130,6 +146,24 @@ SHA256: db31a06a01245b992a588f5deed1bba2bb03f590caaa3fa156328e075b963e1c
 
 Package: com.xrzs.controlcenteroffset
 Name: ControlCenterOffset
+Version: 2.4-1
+Architecture: iphoneos-arm64e
+Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iOS 16–17 的 iPhone 可恢复顶部状态栏，并单独开启横屏防遮挡。
+Maintainer: A心如止水
+Author: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.wkk.controlcenteroffset
+Replaces: com.wkk.controlcenteroffset
+Installed-Size: 443
+Filename: ./debs/com.xrzs.controlcenteroffset_2.4-1_iphoneos-arm64e.deb
+Size: 93424
+MD5sum: 05c4566ee94d65de503fa2eded187b8e
+SHA1: dda4371f3842c4668253deaa53135fd7d4d44f7b
+SHA256: 3174e07cf2e2af98f295084ef51d6c56a9d1f18bef2a32df816c181f02813b04
+
+Package: com.xrzs.controlcenteroffset
+Name: ControlCenterOffset
 Version: 2.1-3
 Architecture: iphoneos-arm64e
 Description: 控制中心偏移。可整体上下移动，或分别调整上下边距。支持实时示意、1 pt 微调及恢复原位。
@@ -177,6 +211,22 @@ Size: 35388
 MD5sum: ec0f4c6682ff01fbcea5cd2f31b65a62
 SHA1: 80546fd66d5318ba07a0a71fe873637836a5081d
 SHA256: 5e6f01e306e68f2a3526543fbe34dcc0eb22694fdea70f459adba011630cbc54
+
+Package: com.xrzs.gameswipeguard
+Name: 横屏游戏防误触
+Version: 1.1-1
+Architecture: iphoneos-arm64e
+Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 16–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 376
+Filename: ./debs/com.xrzs.gameswipeguard_1.1-1_iphoneos-arm64e.deb
+Size: 45128
+MD5sum: fbe1b18d514b62f90665b9d6fe4fe465
+SHA1: faf4e964cca1cca3f8b312df3962c4ca788f1a17
+SHA256: 955a1689d51d164e9ea643f2db47e314f06e05d81e7ee38c9616f5b81d5f318b
 
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
