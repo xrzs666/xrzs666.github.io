@@ -12,6 +12,7 @@ RootHide 隐根插件源 · `iphoneos-arm64e`
 | [ControlCenterOffset · 控制中心偏移](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb) | 2.5-1 | iOS 15–17 |
 | [屏幕朝下自动锁屏](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb) | 1.1-1 | iOS 15–17 |
 | [横屏游戏防误触](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | 1.2-1 | iOS 15–17 |
+| [音量增强](debs/com.xrzs.volumeboost_1.1-1_iphoneos-arm64e.deb) | 1.1-1 | iOS 15–17 |
 
 ## 历史版本
 
