@@ -10,7 +10,7 @@
 | 控制中心偏移 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64.deb) |
 | 屏幕朝下自动锁屏 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb) |
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
-| 音量增强 | 1.3-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.3-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.3-1_iphoneos-arm64.deb) |
+| 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
 
 ## 历史版本
 
@@ -29,6 +29,7 @@
 | 屏幕朝下自动锁屏 | 1.0-1 | iOS 15.0 起 | [隐根](debs/com.xrzs.facedownlock_1.0-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.0-1_iphoneos-arm64.deb)（补编） |
 | 横屏游戏防误触 | 1.1-1 | iOS 16–17 | [隐根](debs/com.xrzs.gameswipeguard_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.1-1_iphoneos-arm64.deb) |
 | 横屏游戏防误触 | 1.0-2 | iOS 16.x | [隐根](debs/com.xrzs.gameswipeguard_1.0-2_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.0-2_iphoneos-arm64.deb)（补编） |
+| 音量增强 | 1.3-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.3-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.3-1_iphoneos-arm64.deb) |
 | 音量增强 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.1-1_iphoneos-arm64.deb) |
 
 每次发布请保留所有此前已上架的 DEB 和原下载路径。索引按包名、版本、架构三项区分记录，保留两类架构的所有版本，不用单版本扫描覆盖。同步更新首页、历史列表、Packages、各压缩索引和 Release 校验值。
