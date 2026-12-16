@@ -64,6 +64,22 @@ MD5sum: edb193ad4f6dd87dd8f7d0d2277f542f
 SHA1: f20a9643f94a22dcf5f5100384984f26742f9b78
 SHA256: 66ae2d0b4d81838148458e1a3d9e56a4efacd01760e4268b5728373f69ab942e
 
+Package: com.xrzs.volumeboost
+Name: 音量增强
+Version: 1.1-1
+Architecture: iphoneos-arm64e
+Description: 内置扬声器外放增益 100%–300%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，依赖系统音频服务加载，首次安装后请重启用户空间。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 541
+Filename: ./debs/com.xrzs.volumeboost_1.1-1_iphoneos-arm64e.deb
+Size: 70654
+MD5sum: 28d802c92b21cf4219cdc167c71943e4
+SHA1: e187b0f5cbbf554b74df30cdc150196f1581c88f
+SHA256: b24b119c9c62d8f79a0b1f9b2303d61b55a9008d96841d89acd214c74a289714
+
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.4-2
