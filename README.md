@@ -11,6 +11,7 @@
 | 屏幕朝下自动锁屏 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb) |
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
 | 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
+| 网络互斥 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.netexclusion_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.netexclusion_1.1-1_iphoneos-arm64.deb) |
 
 ## 历史版本
 
