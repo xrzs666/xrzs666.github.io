@@ -80,6 +80,22 @@ MD5sum: 2d61cb3337c2ccdece6923f07bd28eb5
 SHA1: a1d291895d73924e53a853b3c77e41486ddef693
 SHA256: 2bfe8d6ef0f4b38d8a16fd261563fc94b78e1b2a10bfb4900e71a4965777547a
 
+Package: com.xrzs.netexclusion
+Name: 网络互斥
+Version: 1.1-1
+Architecture: iphoneos-arm64e
+Description: iOS 15–17，Wi-Fi 与蜂窝数据互斥，最后开启优先。开启 Wi-Fi 后 30 秒未连接，自动开数据并关闭 Wi-Fi；可在设置中停用回退。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 411
+Filename: ./debs/com.xrzs.netexclusion_1.1-1_iphoneos-arm64e.deb
+Size: 66230
+MD5sum: 80980d400d2975e70f222a95d42ff161
+SHA1: cebd8d5d6efea6760c29d174803c4c0afc40b243
+SHA256: 9e43dfbf2e4bfc3b8f9a5428c133ec890ceccad786e2a3b68dd4eac2576796af
+
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.4-2
@@ -373,6 +389,22 @@ Size: 90194
 MD5sum: ddd02ea5e5c2b9e86706aa1ba99d8442
 SHA1: 5144305cefe4127c7661b7ed216362f5b23a100f
 SHA256: 5cf15a99b229ad40c13c0a3e82119266908b376e819cfce81e7a8356252f6b40
+
+Package: com.xrzs.netexclusion
+Name: 网络互斥
+Version: 1.1-1
+Architecture: iphoneos-arm64
+Description: iOS 15–17，Wi-Fi 与蜂窝数据互斥，最后开启优先。开启 Wi-Fi 后 30 秒未连接，自动开数据并关闭 Wi-Fi；可在设置中停用回退。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 411
+Filename: ./debs/com.xrzs.netexclusion_1.1-1_iphoneos-arm64.deb
+Size: 66340
+MD5sum: 33591672fbccf4ff0869245c24b89693
+SHA1: 4e1890a97e3272ffc369b386f64fa23c85b61b04
+SHA256: 22eb4049c37de9b48dd1205cb3d42bad74e54bd9a3e9af7cb492519d8c04133b
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
