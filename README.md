@@ -12,6 +12,7 @@
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
 | 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
 | 网络互斥 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64.deb) |
+| 键盘画布 | 1.6-1 | iOS 16.x | [隐根](debs/com.xrzs.keycanvas_1.6-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.keycanvas_1.6-1_iphoneos-arm64.deb) |
 
 ## 历史版本
 
