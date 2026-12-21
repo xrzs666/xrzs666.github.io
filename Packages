@@ -96,22 +96,6 @@ MD5sum: 2fe375d4d26af7c78c4580430680d830
 SHA1: 4a6462d1909f8ac244d171e6c76c3280da8efb6d
 SHA256: aaa65f22124cd9614db58de9b1f74bacabb7df3313115f5a85171ede7c80cf2d
 
-Package: com.xrzs.keycanvas
-Name: 键盘画布
-Version: 1.6-1
-Architecture: iphoneos-arm64e
-Description: iOS 16 原生键盘主题。自选背景、逐键换色、导入相册或文件图片，可设置单键贴图。
-Author: A心如止水
-Maintainer: A心如止水
-Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, ws.hbang.common, preferenceloader
-Installed-Size: 1559
-Filename: ./debs/com.xrzs.keycanvas_1.6-1_iphoneos-arm64e.deb
-Size: 1090716
-MD5sum: 49175728723dba4f0fa5d4ecfd35052f
-SHA1: 7fe27c2aee866d43e41b3db5e87d221bc542f57a
-SHA256: fe90006ce72757275c929c730b9316ecab05e7e4c233de5af15191aca56391f0
-
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.4-2
@@ -453,22 +437,6 @@ Size: 72864
 MD5sum: cfbf655733718477a88448538b7a01be
 SHA1: f25f3fdb87c215ca364a4dd3e3b60ea6c76bc465
 SHA256: 9cb316f6496aed3ff97dd848daf285a9915a6c5f7876154808702d6969cdc85c
-
-Package: com.xrzs.keycanvas
-Name: 键盘画布
-Version: 1.6-1
-Architecture: iphoneos-arm64
-Description: iOS 16 原生键盘主题。自选背景、逐键换色、导入相册或文件图片，可设置单键贴图。
-Author: A心如止水
-Maintainer: A心如止水
-Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, ws.hbang.common, preferenceloader
-Installed-Size: 1559
-Filename: ./debs/com.xrzs.keycanvas_1.6-1_iphoneos-arm64.deb
-Size: 1090832
-MD5sum: 7fd0d7499a0d592f0ccb37a25165598b
-SHA1: cc8fd084b9159e772f80823228453cc14c44b1af
-SHA256: dafc36a17219fc8bbe202aba3fbd0fefe99060dcdddbf6e3eabfa8382898cfc9
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
