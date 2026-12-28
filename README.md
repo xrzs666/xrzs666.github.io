@@ -6,7 +6,7 @@
 
 | 插件 | 版本 | 包内系统要求 | RootHide | 普通无根 |
 | --- | --- | --- | --- | --- |
-| 苹果音乐桌面歌词 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64.deb) |
+| 苹果音乐桌面歌词 | 2.6-1 | iOS 15–17 | [隐根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64.deb) |
 | 控制中心偏移 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64.deb) |
 | 屏幕朝下自动锁屏 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb) |
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
@@ -19,6 +19,7 @@
 
 | 插件 | 版本 | 包内系统要求 | RootHide | 普通无根 |
 | --- | --- | --- | --- | --- |
+| 苹果音乐桌面歌词 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64.deb) |
 | 苹果音乐桌面歌词 | 2.4-2 | iOS 16–17 | [隐根](debs/com.xrzs.lyricshome_2.4-2_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.4-2_iphoneos-arm64.deb) |
 | 苹果音乐桌面歌词 | 2.3-1 | iOS 16–17 | [隐根](debs/com.xrzs.lyricshome_2.3-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.3-1_iphoneos-arm64.deb) |
 | 苹果音乐桌面歌词 | 2.1-1 | iOS 16–17 | [隐根](debs/com.xrzs.lyricshome_2.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.1-1_iphoneos-arm64.deb) |
