@@ -1,18 +1,18 @@
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
-Version: 2.5-1
+Version: 2.6-1
 Architecture: iphoneos-arm64e
-Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
+Description: iOS 15–17 桌面歌词。修复弦波 432 重签后已连接却不显示歌词，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Installed-Size: 1471
-Filename: ./debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64e.deb
-Size: 626366
-MD5sum: 0035e1e81140d37e17e4445fe2a7b148
-SHA1: b8a4ab736dd1d7b5754796d73bc27a41e8338b3a
-SHA256: 6690e02ab801e5a67736554dbd3f3aefa5c21ccbbf1369fb9bbc90feeb02e24d
+Installed-Size: 1482
+Filename: ./debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64e.deb
+Size: 623110
+MD5sum: 46b7e528285ca2893832ffb53ae83157
+SHA1: a9f12ba609a8195ee9ceff0840fbcf23eed3e738
+SHA256: 8e8b7b46cb4cbcca18c251220e6906608903b924ebe4ed6d528746f3c226d410
 
 Package: com.xrzs.controlcenteroffset
 Name: ControlCenterOffset
@@ -95,6 +95,22 @@ Size: 72760
 MD5sum: 2fe375d4d26af7c78c4580430680d830
 SHA1: 4a6462d1909f8ac244d171e6c76c3280da8efb6d
 SHA256: aaa65f22124cd9614db58de9b1f74bacabb7df3313115f5a85171ede7c80cf2d
+
+Package: com.xrzs.lyricshome
+Name: 苹果音乐桌面歌词
+Version: 2.5-1
+Architecture: iphoneos-arm64e
+Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 1471
+Filename: ./debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64e.deb
+Size: 626366
+MD5sum: 0035e1e81140d37e17e4445fe2a7b148
+SHA1: b8a4ab736dd1d7b5754796d73bc27a41e8338b3a
+SHA256: 6690e02ab801e5a67736554dbd3f3aefa5c21ccbbf1369fb9bbc90feeb02e24d
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
@@ -342,19 +358,19 @@ SHA256: 997de8cfe6cee5daa9d0cf59ff43ca03f00f7bc72353a91a65b02873febd985a
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
-Version: 2.5-1
+Version: 2.6-1
 Architecture: iphoneos-arm64
-Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
+Description: iOS 15–17 桌面歌词。修复弦波 432 重签后已连接却不显示歌词，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Installed-Size: 1471
-Filename: ./debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64.deb
-Size: 626474
-MD5sum: 7c9a0bc3ee99f3fc7ba5a7c977744a39
-SHA1: ae477629079559ed86dfe8cfc341cd5709ccce63
-SHA256: 392087b7cb8e43f6543bae67cddf106c448637cdea8764b3c24f48a0d3b01f60
+Installed-Size: 1482
+Filename: ./debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64.deb
+Size: 623258
+MD5sum: 5708aac2c011f5218ea6011421e3c7bc
+SHA1: 7581fcd80ea924acfa83c261b2c1c242d93fb813
+SHA256: ab68c9a517bc3d0cb1af963ec955dbfa65a7eb378b946c9647b5752fd688e1a7
 
 Package: com.xrzs.controlcenteroffset
 Name: ControlCenterOffset
@@ -437,6 +453,22 @@ Size: 72864
 MD5sum: cfbf655733718477a88448538b7a01be
 SHA1: f25f3fdb87c215ca364a4dd3e3b60ea6c76bc465
 SHA256: 9cb316f6496aed3ff97dd848daf285a9915a6c5f7876154808702d6969cdc85c
+
+Package: com.xrzs.lyricshome
+Name: 苹果音乐桌面歌词
+Version: 2.5-1
+Architecture: iphoneos-arm64
+Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 1471
+Filename: ./debs/com.xrzs.lyricshome_2.5-1_iphoneos-arm64.deb
+Size: 626474
+MD5sum: 7c9a0bc3ee99f3fc7ba5a7c977744a39
+SHA1: ae477629079559ed86dfe8cfc341cd5709ccce63
+SHA256: 392087b7cb8e43f6543bae67cddf106c448637cdea8764b3c24f48a0d3b01f60
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
