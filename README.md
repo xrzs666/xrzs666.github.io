@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | 苹果音乐桌面歌词 | 2.6-1 | iOS 15–17 | [隐根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64.deb) |
 | 控制中心偏移 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64.deb) |
-| 屏幕朝下自动锁屏 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb) |
+| 屏幕朝下自动锁屏 | 2.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64.deb) |
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
 | 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
 | 网络互斥 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64.deb) |
@@ -28,6 +28,7 @@
 | 苹果音乐桌面歌词 | 1.5-1 | iOS 16.x | [隐根](debs/com.xrzs.lyricshome_1.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_1.5-1_iphoneos-arm64.deb)（补编） |
 | 控制中心偏移 | 2.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.controlcenteroffset_2.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.4-1_iphoneos-arm64.deb) |
 | 控制中心偏移 | 2.1-3 | iOS 15.0 起 | [隐根](debs/com.xrzs.controlcenteroffset_2.1-3_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.1-3_iphoneos-arm64.deb) |
+| 屏幕朝下自动锁屏 | 1.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb) |
 | 屏幕朝下自动锁屏 | 1.0-2 | iOS 15.0 起 | [隐根](debs/com.xrzs.facedownlock_1.0-2_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.0-2_iphoneos-arm64.deb)（补编） |
 | 屏幕朝下自动锁屏 | 1.0-1 | iOS 15.0 起 | [隐根](debs/com.xrzs.facedownlock_1.0-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_1.0-1_iphoneos-arm64.deb)（补编） |
 | 横屏游戏防误触 | 1.1-1 | iOS 16–17 | [隐根](debs/com.xrzs.gameswipeguard_1.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.1-1_iphoneos-arm64.deb) |

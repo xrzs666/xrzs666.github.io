@@ -34,19 +34,19 @@ SHA256: 77012ea565b11285127efed7310e88246df26cb7d1fc0c76ec62c98295cb16bd
 
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
-Version: 1.1-1
+Version: 2.1-1
 Architecture: iphoneos-arm64e
-Description: iOS 15–17 测试版。翻转后平放、静止且顶部近距离遮挡才请求锁屏。支持只检测不锁屏。
+Description: iOS 15–17。系统识别倒扣后请求休眠并锁定，短暂抑制抬起唤醒。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Installed-Size: 409
-Filename: ./debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb
-Size: 51968
-MD5sum: 72462bb6e3f03cca1a1b07d8c7fd5ee0
-SHA1: 3ace15c189dd8a94cce6a06879b21a51eea8533a
-SHA256: 1a6599671a8918c03f7243f11d12b691b171a2fdd8dda49d8e822d4905fb3b19
+Installed-Size: 344
+Filename: ./debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64e.deb
+Size: 42160
+MD5sum: ed515234706e1dc4996c80f2fc13dcd3
+SHA1: 9145f279ba4218b4f0977659a2a271e12b4e9a2c
+SHA256: dc0a5e30b7b035e5591b0cacf42aea0bb218384c5d0cde19e74bc2e9aeb16df7
 
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
@@ -245,6 +245,22 @@ SHA256: b1b37a6439cdd5abcad61041569e8168a031d854567707b29069e1fba2120971
 
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
+Version: 1.1-1
+Architecture: iphoneos-arm64e
+Description: iOS 15–17 测试版。翻转后平放、静止且顶部近距离遮挡才请求锁屏。支持只检测不锁屏。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 409
+Filename: ./debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64e.deb
+Size: 51968
+MD5sum: 72462bb6e3f03cca1a1b07d8c7fd5ee0
+SHA1: 3ace15c189dd8a94cce6a06879b21a51eea8533a
+SHA256: 1a6599671a8918c03f7243f11d12b691b171a2fdd8dda49d8e822d4905fb3b19
+
+Package: com.xrzs.facedownlock
+Name: 屏幕朝下自动锁屏
 Version: 1.0-2
 Architecture: iphoneos-arm64e
 Description: 亮屏时把手机屏幕朝下扣在桌面上自动锁屏，拿起不触发。在「设置」中可随时关闭。
@@ -407,19 +423,19 @@ SHA256: cc40936cebcffd675afe13dfcdd29f1a40fd52af287fb8997004dc5849b5e95f
 
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
-Version: 1.1-1
+Version: 2.1-1
 Architecture: iphoneos-arm64
-Description: iOS 15–17 测试版。翻转后平放、静止且顶部近距离遮挡才请求锁屏。支持只检测不锁屏。
+Description: iOS 15–17。系统识别倒扣后请求休眠并锁定，短暂抑制抬起唤醒。
 Author: A心如止水
 Maintainer: A心如止水
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Installed-Size: 409
-Filename: ./debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb
-Size: 51968
-MD5sum: 8c8b1aab7614cd6911bad8f43f836cab
-SHA1: ec9410e6443ac106e98bc7c7ef8931807cf7e836
-SHA256: 621412da11f4685dd2488f22375f0567d164084fe4d6acf191218fe516de4069
+Installed-Size: 344
+Filename: ./debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64.deb
+Size: 42204
+MD5sum: e37bc7c8ac7e028836c16660afcb39de
+SHA1: 4fa140b24cd740744445dce9e2928bba8446d816
+SHA256: 6d4f91435282834ed3fc642d027a440e992062b1ca1b85c15ec47f05027481a0
 
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
@@ -615,6 +631,22 @@ Size: 62454
 MD5sum: d6e8d2f554d7fe4087af30340bd490da
 SHA1: 0e3fdfd8fc505533caafdbd8a96dd9e46529b22c
 SHA256: 09ef3fa331be60e80c3c8b8effcb0fdee7e45cd1b5a4f93f94af810cb91dd74f
+
+Package: com.xrzs.facedownlock
+Name: 屏幕朝下自动锁屏
+Version: 1.1-1
+Architecture: iphoneos-arm64
+Description: iOS 15–17 测试版。翻转后平放、静止且顶部近距离遮挡才请求锁屏。支持只检测不锁屏。
+Author: A心如止水
+Maintainer: A心如止水
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Installed-Size: 409
+Filename: ./debs/com.xrzs.facedownlock_1.1-1_iphoneos-arm64.deb
+Size: 51968
+MD5sum: 8c8b1aab7614cd6911bad8f43f836cab
+SHA1: ec9410e6443ac106e98bc7c7ef8931807cf7e836
+SHA256: 621412da11f4685dd2488f22375f0567d164084fe4d6acf191218fe516de4069
 
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
