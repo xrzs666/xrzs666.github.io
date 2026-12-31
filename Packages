@@ -96,6 +96,21 @@ MD5sum: 2fe375d4d26af7c78c4580430680d830
 SHA1: 4a6462d1909f8ac244d171e6c76c3280da8efb6d
 SHA256: aaa65f22124cd9614db58de9b1f74bacabb7df3313115f5a85171ede7c80cf2d
 
+Package: local.statusbar.hidevpn
+Name: HideVPN
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Author: HideVPN Project
+Maintainer: HideVPN Project <hidevpn@example.invalid>
+Description: Hide the UIKit VPN status bar indicator on iOS 15-17.
+Filename: ./debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64e.deb
+Size: 3368
+MD5sum: a1ec1a745ee7e2be8b559f34cad8d558
+SHA1: d5e7e431f06c8cbd72d263f82d4a2d4e606bf252
+SHA256: 57cfd67bbe1be02854254d8afda1b5a5654c39f61ae99c50322b79facd27a44c
+
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.5-1
@@ -453,6 +468,21 @@ Size: 72864
 MD5sum: cfbf655733718477a88448538b7a01be
 SHA1: f25f3fdb87c215ca364a4dd3e3b60ea6c76bc465
 SHA256: 9cb316f6496aed3ff97dd848daf285a9915a6c5f7876154808702d6969cdc85c
+
+Package: local.statusbar.hidevpn
+Name: HideVPN
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Author: HideVPN Project
+Maintainer: HideVPN Project <hidevpn@example.invalid>
+Description: Hide the UIKit VPN status bar indicator on iOS 15-17.
+Filename: ./debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64.deb
+Size: 3396
+MD5sum: 19815999c754f389d77087b3c1c86e81
+SHA1: ccb2be0fb5146e5d77c9f9aa15a75f36957e3535
+SHA256: 5cfe56d108690bfd9563762bc7bd511d01c4fcafb8083af40f4d450e90c600da
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词

@@ -12,6 +12,7 @@
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
 | 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
 | 网络互斥 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64.deb) |
+| HideVPN | 1.0.0 | iOS 15–17 | [隐根](debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64e.deb) | [无根](debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64.deb) |
 
 ## 历史版本
 
