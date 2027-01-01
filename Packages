@@ -111,6 +111,38 @@ MD5sum: a1ec1a745ee7e2be8b559f34cad8d558
 SHA1: d5e7e431f06c8cbd72d263f82d4a2d4e606bf252
 SHA256: 57cfd67bbe1be02854254d8afda1b5a5654c39f61ae99c50322b79facd27a44c
 
+Package: com.xrzs.spek.deb
+Name: Spek (RootHide)
+Version: 0.8.5-39
+Architecture: iphoneos-arm64e
+Section: Multimedia
+Maintainer: Spek iOS <spek@localhost>
+Depends: firmware (>= 15.0), uikittools
+Installed-Size: 13776
+Description: Spek audio analyzer and tuner for RootHide
+ Standalone application with a home screen icon and sharing extension.
+Filename: ./debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64e.deb
+Size: 9432688
+MD5sum: fcdb29143598b5b50e2f76da9b02e7aa
+SHA1: ee1324200d199a016b3c43c0baa4139f15cdbb39
+SHA256: cd478ecc2a3f62b616c90ba3f96bd4e72be6fe64262e04f08736df1bd81cd115
+
+Package: com.xrzs.reson432
+Name: 弦波 432
+Version: 2.1.5-1
+Architecture: iphoneos-arm64e
+Section: Multimedia
+Author: A心如止水
+Maintainer: A心如止水
+Description: 弦波 432 · 隐根版。独立音乐播放器，八档调音、歌词、BASS 与原生引擎。仅供个人非商业使用。
+Depends: firmware (>= 15.0), firmware (<< 18.0), uikittools
+Installed-Size: 11684
+Filename: ./debs/com.xrzs.reson432_2.1.5-1_iphoneos-arm64e.deb
+Size: 8965210
+MD5sum: b7cd5dc95891fd9b088819918b6748ed
+SHA1: d160ba7ad5790d770513a0192e7bacc3f6a0195a
+SHA256: 18367705fc9e121556cf41c4f6f563f09e9470f3ee89ee7caf6329e9b2ea6347
+
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.5-1
@@ -499,6 +531,38 @@ Size: 3396
 MD5sum: 19815999c754f389d77087b3c1c86e81
 SHA1: ccb2be0fb5146e5d77c9f9aa15a75f36957e3535
 SHA256: 5cfe56d108690bfd9563762bc7bd511d01c4fcafb8083af40f4d450e90c600da
+
+Package: com.xrzs.spek.deb
+Name: Spek (Rootless)
+Version: 0.8.5-39
+Architecture: iphoneos-arm64
+Section: Multimedia
+Maintainer: Spek iOS <spek@localhost>
+Depends: firmware (>= 15.0), uikittools
+Installed-Size: 13776
+Description: Spek audio analyzer and tuner for Rootless
+ Standalone application with a home screen icon and sharing extension.
+Filename: ./debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64.deb
+Size: 9433188
+MD5sum: db6699ea1e39b65f79a7c6d7cdf19e2d
+SHA1: f26d1fbc33c9b622d1651a52e1dbbe241d6732c4
+SHA256: d2d393dd583b5fd400f143f05bbc9282e707c4900a1854cde12d59d28ffa7418
+
+Package: com.xrzs.reson432
+Name: 弦波 432
+Version: 2.1.5-1
+Architecture: iphoneos-arm64
+Section: Multimedia
+Author: A心如止水
+Maintainer: A心如止水
+Description: 弦波 432 · 无根版。独立音乐播放器，八档调音、歌词、BASS 与原生引擎。仅供个人非商业使用。
+Depends: firmware (>= 15.0), firmware (<< 18.0), uikittools
+Installed-Size: 11684
+Filename: ./debs/com.xrzs.reson432_2.1.5-1_iphoneos-arm64.deb
+Size: 8965322
+MD5sum: 525f0f114850335fb9d60611c26d31cb
+SHA1: a90b6b2b6ddb3f5e0b679f8725b01e4a92beea4e
+SHA256: 66ddf5522a94403b8a8066d19ac37a9189a9f08436082e1f4d8d1e953cbf08aa
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
