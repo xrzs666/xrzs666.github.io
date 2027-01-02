@@ -12,9 +12,10 @@
 | 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
 | 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
 | 网络互斥 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64.deb) |
-| HideVPN | 1.0.0 | iOS 15–17 | [隐根](debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64e.deb) | [无根](debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64.deb) |
+| 隐藏 VPN 图标<br>隐藏 iOS 状态栏中的 VPN 图标，不会关闭 VPN 或断开连接。 | 1.0.0 | iOS 15–17 | [隐根](debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64e.deb) | [无根](debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64.deb) |
 | Spek | 0.8.5-39 | iOS 15.0 起 | [隐根](debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64.deb) |
 | 弦波 432 | 2.1.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.reson432_2.1.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.reson432_2.1.5-1_iphoneos-arm64.deb) |
+| GitHub 下载列表显示修复<br>修复 GitHub 发布页不显示下载文件列表的问题，适用于 iOS 版 Safari、Chrome 和 Edge。 | 1.0.0 | iOS 15.0 起 | [隐根](debs/local.github.releasefix_1.0.0_iphoneos-arm64e.deb) | [无根](debs/local.github.releasefix_1.0.0_iphoneos-arm64.deb) |
 
 ## 历史版本
 

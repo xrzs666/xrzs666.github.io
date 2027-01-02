@@ -97,14 +97,14 @@ SHA1: 4a6462d1909f8ac244d171e6c76c3280da8efb6d
 SHA256: aaa65f22124cd9614db58de9b1f74bacabb7df3313115f5a85171ede7c80cf2d
 
 Package: local.statusbar.hidevpn
-Name: HideVPN
+Name: 隐藏 VPN 图标
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
 Author: HideVPN Project
 Maintainer: HideVPN Project <hidevpn@example.invalid>
-Description: Hide the UIKit VPN status bar indicator on iOS 15-17.
+Description: 隐藏 iOS 状态栏中的 VPN 图标，不会关闭 VPN 或断开连接。
 Filename: ./debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64e.deb
 Size: 3368
 MD5sum: a1ec1a745ee7e2be8b559f34cad8d558
@@ -142,6 +142,20 @@ Size: 8965210
 MD5sum: b7cd5dc95891fd9b088819918b6748ed
 SHA1: d160ba7ad5790d770513a0192e7bacc3f6a0195a
 SHA256: 18367705fc9e121556cf41c4f6f563f09e9470f3ee89ee7caf6329e9b2ea6347
+
+Package: local.github.releasefix
+Name: GitHub 下载列表显示修复
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: GHReleaseFix
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit | org.coolstar.libhooker
+Description: 修复 GitHub 发布页不显示下载文件列表的问题，适用于 iOS 版 Safari、Chrome 和 Edge。
+Filename: ./debs/local.github.releasefix_1.0.0_iphoneos-arm64e.deb
+Size: 5652
+MD5sum: 977c1a56e92bb762cd2098c8b65ad65a
+SHA1: 469b3d63131462ad47e8b6bccf8cb28be3c7ec42
+SHA256: 6f7bb78f1d4075916ac9bafe4359b9afec2afc6ef00601f4d398e0a7899e37bf
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
@@ -518,14 +532,14 @@ SHA1: f25f3fdb87c215ca364a4dd3e3b60ea6c76bc465
 SHA256: 9cb316f6496aed3ff97dd848daf285a9915a6c5f7876154808702d6969cdc85c
 
 Package: local.statusbar.hidevpn
-Name: HideVPN
+Name: 隐藏 VPN 图标
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
 Author: HideVPN Project
 Maintainer: HideVPN Project <hidevpn@example.invalid>
-Description: Hide the UIKit VPN status bar indicator on iOS 15-17.
+Description: 隐藏 iOS 状态栏中的 VPN 图标，不会关闭 VPN 或断开连接。
 Filename: ./debs/local.statusbar.hidevpn_1.0.0_iphoneos-arm64.deb
 Size: 3396
 MD5sum: 19815999c754f389d77087b3c1c86e81
@@ -563,6 +577,20 @@ Size: 8965322
 MD5sum: 525f0f114850335fb9d60611c26d31cb
 SHA1: a90b6b2b6ddb3f5e0b679f8725b01e4a92beea4e
 SHA256: 66ddf5522a94403b8a8066d19ac37a9189a9f08436082e1f4d8d1e953cbf08aa
+
+Package: local.github.releasefix
+Name: GitHub 下载列表显示修复
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: GHReleaseFix
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit | org.coolstar.libhooker
+Description: 修复 GitHub 发布页不显示下载文件列表的问题，适用于 iOS 版 Safari、Chrome 和 Edge。
+Filename: ./debs/local.github.releasefix_1.0.0_iphoneos-arm64.deb
+Size: 5672
+MD5sum: b80069dc42d4e92f3f1f92ce87018eb1
+SHA1: 1709dbcd1656bf4d4fc2067e3b3c7c51b3a56dee
+SHA256: eb27b6fdbef0a8f66491f8c5440b41cc67071bd29d0694f29a7277d436038e95
 
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
