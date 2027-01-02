@@ -1,6 +1,7 @@
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.6-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17 桌面歌词。修复弦波 432 重签后已连接却不显示歌词，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
@@ -15,8 +16,9 @@ SHA1: a9f12ba609a8195ee9ceff0840fbcf23eed3e738
 SHA256: 8e8b7b46cb4cbcca18c251220e6906608903b924ebe4ed6d528746f3c226d410
 
 Package: com.xrzs.controlcenteroffset
-Name: ControlCenterOffset
+Name: 控制中心偏移
 Version: 2.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.controlcenteroffset.png
 Architecture: iphoneos-arm64e
 Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iPhone 可独立开启「恢复顶部状态栏」和「横屏防遮挡」。
 Maintainer: A心如止水
@@ -35,6 +37,7 @@ SHA256: 77012ea565b11285127efed7310e88246df26cb7d1fc0c76ec62c98295cb16bd
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 2.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17。系统识别倒扣后请求休眠并锁定，短暂抑制抬起唤醒。
 Author: A心如止水
@@ -51,6 +54,7 @@ SHA256: dc0a5e30b7b035e5591b0cacf42aea0bb218384c5d0cde19e74bc2e9aeb16df7
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
 Version: 1.2-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.gameswipeguard.png
 Architecture: iphoneos-arm64e
 Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 15–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
 Author: A心如止水
@@ -67,6 +71,7 @@ SHA256: 66ae2d0b4d81838148458e1a3d9e56a4efacd01760e4268b5728373f69ab942e
 Package: com.xrzs.volumeboost
 Name: 音量增强
 Version: 1.4-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.volumeboost.png
 Architecture: iphoneos-arm64e
 Description: 全局外放 100%–200%，音乐、通知和铃声共同增强。保留独立媒体 1000% 和听筒 150%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，增加 iOS 17 外放兼容识别和音频诊断，依赖系统音频服务加载，首次安装后请重启用户空间。
 Author: A心如止水
@@ -83,6 +88,7 @@ SHA256: 2bfe8d6ef0f4b38d8a16fd261563fc94b78e1b2a10bfb4900e71a4965777547a
 Package: com.xrzs.netexclusion
 Name: 网络互斥
 Version: 1.2-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.netexclusion.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17，Wi-Fi 与蜂窝数据互斥。已连接后断线或首次打开，连续 30 秒未连上 Wi-Fi 时切回蜂窝数据。个人热点开启时暂停。
 Author: A心如止水
@@ -99,6 +105,7 @@ SHA256: aaa65f22124cd9614db58de9b1f74bacabb7df3313115f5a85171ede7c80cf2d
 Package: local.statusbar.hidevpn
 Name: 隐藏 VPN 图标
 Version: 1.0.0
+Icon: https://xrzs666.github.io/icons/local.statusbar.hidevpn.png
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
@@ -112,15 +119,15 @@ SHA1: d5e7e431f06c8cbd72d263f82d4a2d4e606bf252
 SHA256: 57cfd67bbe1be02854254d8afda1b5a5654c39f61ae99c50322b79facd27a44c
 
 Package: com.xrzs.spek.deb
-Name: Spek (RootHide)
+Name: Spek 音频分析与调音
 Version: 0.8.5-39
+Icon: https://xrzs666.github.io/icons/com.xrzs.spek.deb.png
 Architecture: iphoneos-arm64e
 Section: Multimedia
 Maintainer: Spek iOS <spek@localhost>
 Depends: firmware (>= 15.0), uikittools
 Installed-Size: 13776
-Description: Spek audio analyzer and tuner for RootHide
- Standalone application with a home screen icon and sharing extension.
+Description: 查看音频频谱，使用调音器，支持从系统分享菜单导入文件。
 Filename: ./debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64e.deb
 Size: 9432688
 MD5sum: fcdb29143598b5b50e2f76da9b02e7aa
@@ -130,6 +137,7 @@ SHA256: cd478ecc2a3f62b616c90ba3f96bd4e72be6fe64262e04f08736df1bd81cd115
 Package: com.xrzs.reson432
 Name: 弦波 432
 Version: 2.1.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.reson432.png
 Architecture: iphoneos-arm64e
 Section: Multimedia
 Author: A心如止水
@@ -146,6 +154,7 @@ SHA256: 18367705fc9e121556cf41c4f6f563f09e9470f3ee89ee7caf6329e9b2ea6347
 Package: local.github.releasefix
 Name: GitHub 下载列表显示修复
 Version: 1.0.0
+Icon: https://xrzs666.github.io/icons/local.github.releasefix.png
 Architecture: iphoneos-arm64e
 Maintainer: GHReleaseFix
 Section: Tweaks
@@ -157,9 +166,29 @@ MD5sum: 977c1a56e92bb762cd2098c8b65ad65a
 SHA1: 469b3d63131462ad47e8b6bccf8cb28be3c7ec42
 SHA256: 6f7bb78f1d4075916ac9bafe4359b9afec2afc6ef00601f4d398e0a7899e37bf
 
+Package: com.xrzs.deck
+Name: 插件管理 Deck
+Version: 1.34-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.deck.png
+Architecture: iphoneos-arm64e
+Installed-Size: 4166
+Author: A心如止水
+Maintainer: A心如止水
+Conflicts: com.xrzs666.deck
+Replaces: com.xrzs666.deck
+Section: Utilities
+Depends: firmware (>= 15.0), apt, dpkg
+Description: 管理已安装的插件、浏览软件源、离线备份安装包，支持通过 APT 卸载。
+Filename: ./debs/com.xrzs.deck_1.34-1_iphoneos-arm64e.deb
+Size: 3828344
+MD5sum: c18b6c7fe536b144b967aad7a78f058c
+SHA1: 3d381f92eeea1b269db12b420d45d27f415518da
+SHA256: 2bacf00655a766ad5cba274c623fc74108e65f3ff7ad1bd456c1b9a085c09460
+
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
@@ -176,6 +205,7 @@ SHA256: 6690e02ab801e5a67736554dbd3f3aefa5c21ccbbf1369fb9bbc90feeb02e24d
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.4-2
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: iOS 16–17 桌面歌词。修订弦波 432 跨应用显示、前后台判断和歌词交接诊断。可与弦波 1.2.2 配合使用。
 Author: A心如止水
@@ -192,6 +222,7 @@ SHA256: 21c9719ba4aa062031a4f5add1b6d6af921f92395596af980fe3e6546f60c378
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.3-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: iOS 16–17 桌面歌词。修复网易云渐变未完成就切句：逐字跟随末字，逐行和实时单句按节奏估算，保留每款播放器独立选源与校时。
 Author: A心如止水
@@ -208,6 +239,7 @@ SHA256: ce128b5285968987e20b6ffa252fc073f98cd87fc119f6fc0bc9cf064b62c01f
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: iOS 16–17 桌面歌词。适配主屏场景切换及当前曲目读取，保留逐字渐变、下一句、QQ 多源匹配和五款播放器独立校时。需要支持加载桌面插件的环境。
 Author: A心如止水
@@ -224,6 +256,7 @@ SHA256: 7afe86a9a7cc8a026f29f5418c32be4a47552dccf5140905810da6ebdeb3ee46
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.0-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: QQ 音乐逐字唱完保持全亮，等下一句开始再切换。新增 QQ 与网易云社区逐字库、酷狗同步歌词，保留五款播放器独立校时。
 Author: A心如止水
@@ -240,6 +273,7 @@ SHA256: 569ddddf7e8c9debd3a42e370f05512acb7f0d06460c4b848f330e54b25002e3
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 1.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64e
 Description: Apple Music、KA Music 与 Coda 悬浮歌词。修复星号播放器识别，适配 Coda 实时歌词与时间轴、分语种校时、逐字渐变、满宽和触摸穿透。
 Author: A心如止水
@@ -254,8 +288,9 @@ SHA1: 69e503810506ecd77a8b6ebf629e4323a5b5f7f8
 SHA256: db31a06a01245b992a588f5deed1bba2bb03f590caaa3fa156328e075b963e1c
 
 Package: com.xrzs.controlcenteroffset
-Name: ControlCenterOffset
+Name: 控制中心偏移
 Version: 2.4-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.controlcenteroffset.png
 Architecture: iphoneos-arm64e
 Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iOS 16–17 的 iPhone 可恢复顶部状态栏，并单独开启横屏防遮挡。
 Maintainer: A心如止水
@@ -272,8 +307,9 @@ SHA1: dda4371f3842c4668253deaa53135fd7d4d44f7b
 SHA256: 3174e07cf2e2af98f295084ef51d6c56a9d1f18bef2a32df816c181f02813b04
 
 Package: com.xrzs.controlcenteroffset
-Name: ControlCenterOffset
+Name: 控制中心偏移
 Version: 2.1-3
+Icon: https://xrzs666.github.io/icons/com.xrzs.controlcenteroffset.png
 Architecture: iphoneos-arm64e
 Description: 控制中心偏移。可整体上下移动，或分别调整上下边距。支持实时示意、1 pt 微调及恢复原位。
 Maintainer: A心如止水
@@ -292,6 +328,7 @@ SHA256: b1b37a6439cdd5abcad61041569e8168a031d854567707b29069e1fba2120971
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17 测试版。翻转后平放、静止且顶部近距离遮挡才请求锁屏。支持只检测不锁屏。
 Author: A心如止水
@@ -308,6 +345,7 @@ SHA256: 1a6599671a8918c03f7243f11d12b691b171a2fdd8dda49d8e822d4905fb3b19
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 1.0-2
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64e
 Description: 亮屏时把手机屏幕朝下扣在桌面上自动锁屏，拿起不触发。在「设置」中可随时关闭。
 Author: A心如止水
@@ -324,6 +362,7 @@ SHA256: 31674f143d0811c26c2936d32ec08554827e607c5d27a3ad04f75b36867025d0
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 1.0-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64e
 Description: 亮屏时把手机屏幕朝下扣在桌面上自动锁屏，拿起不触发。在「设置」中可随时关闭。
 Author: A心如止水
@@ -340,6 +379,7 @@ SHA256: 5e6f01e306e68f2a3526543fbe34dcc0eb22694fdea70f459adba011630cbc54
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.gameswipeguard.png
 Architecture: iphoneos-arm64e
 Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 16–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
 Author: A心如止水
@@ -356,6 +396,7 @@ SHA256: 955a1689d51d164e9ea643f2db47e314f06e05d81e7ee38c9616f5b81d5f318b
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
 Version: 1.0-2
+Icon: https://xrzs666.github.io/icons/com.xrzs.gameswipeguard.png
 Architecture: iphoneos-arm64e
 Description: 横屏游戏底部上滑两次返回桌面。自动识别游戏，也可在设置里单独开关。仅作用于已有的主屏上滑手势。
 Author: A心如止水
@@ -372,6 +413,7 @@ SHA256: fca689219f9309e5ad26934c47ea1a2be53775a5c715b816df37e8a88279da7d
 Package: com.xrzs.volumeboost
 Name: 音量增强
 Version: 1.3-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.volumeboost.png
 Architecture: iphoneos-arm64e
 Description: 全局外放 100%–200%，音乐、通知和铃声共同增强。保留独立媒体 1000% 和听筒 150%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，依赖系统音频服务加载，首次安装后请重启用户空间。
 Author: A心如止水
@@ -388,6 +430,7 @@ SHA256: 5600b3e638f43a50639917cdea93f3395c5618ed0ee8c12a9ea5e88d46166f13
 Package: com.xrzs.volumeboost
 Name: 音量增强
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.volumeboost.png
 Architecture: iphoneos-arm64e
 Description: 内置扬声器外放增益 100%–300%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，依赖系统音频服务加载，首次安装后请重启用户空间。
 Author: A心如止水
@@ -404,6 +447,7 @@ SHA256: b24b119c9c62d8f79a0b1f9b2303d61b55a9008d96841d89acd214c74a289714
 Package: com.xrzs.netexclusion
 Name: 网络互斥
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.netexclusion.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17，Wi-Fi 与蜂窝数据互斥，最后开启优先。开启 Wi-Fi 后 30 秒未连接，自动开数据并关闭 Wi-Fi；可在设置中停用回退。
 Author: A心如止水
@@ -420,6 +464,7 @@ SHA256: 9e43dfbf2e4bfc3b8f9a5428c133ec890ceccad786e2a3b68dd4eac2576796af
 Package: com.xrzs.netexclusion
 Name: 网络互斥
 Version: 1.0-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.netexclusion.png
 Architecture: iphoneos-arm64e
 Description: iOS 15–17，手动打开 Wi-Fi 关闭蜂窝数据，打开蜂窝数据关闭 Wi-Fi。最后一次开启优先，设置中启用。
 Author: A心如止水
@@ -436,6 +481,7 @@ SHA256: 997de8cfe6cee5daa9d0cf59ff43ca03f00f7bc72353a91a65b02873febd985a
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.6-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17 桌面歌词。修复弦波 432 重签后已连接却不显示歌词，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
@@ -450,8 +496,9 @@ SHA1: 7581fcd80ea924acfa83c261b2c1c242d93fb813
 SHA256: ab68c9a517bc3d0cb1af963ec955dbfa65a7eb378b946c9647b5752fd688e1a7
 
 Package: com.xrzs.controlcenteroffset
-Name: ControlCenterOffset
+Name: 控制中心偏移
 Version: 2.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.controlcenteroffset.png
 Architecture: iphoneos-arm64
 Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iPhone 可独立开启「恢复顶部状态栏」和「横屏防遮挡」。
 Maintainer: A心如止水
@@ -470,6 +517,7 @@ SHA256: cc40936cebcffd675afe13dfcdd29f1a40fd52af287fb8997004dc5849b5e95f
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 2.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17。系统识别倒扣后请求休眠并锁定，短暂抑制抬起唤醒。
 Author: A心如止水
@@ -486,6 +534,7 @@ SHA256: 6d4f91435282834ed3fc642d027a440e992062b1ca1b85c15ec47f05027481a0
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
 Version: 1.2-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.gameswipeguard.png
 Architecture: iphoneos-arm64
 Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 15–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
 Author: A心如止水
@@ -502,6 +551,7 @@ SHA256: b2ce38a94c2d6e3297eec6c60ddf84d2baaad7228f6321471dcd21083e12bd0d
 Package: com.xrzs.volumeboost
 Name: 音量增强
 Version: 1.4-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.volumeboost.png
 Architecture: iphoneos-arm64
 Description: 全局外放 100%–200%，音乐、通知和铃声共同增强。保留独立媒体 1000% 和听筒 150%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，增加 iOS 17 外放兼容识别和音频诊断，依赖系统音频服务加载，首次安装后请重启用户空间。
 Author: A心如止水
@@ -518,6 +568,7 @@ SHA256: 5cf15a99b229ad40c13c0a3e82119266908b376e819cfce81e7a8356252f6b40
 Package: com.xrzs.netexclusion
 Name: 网络互斥
 Version: 1.2-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.netexclusion.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17，Wi-Fi 与蜂窝数据互斥。已连接后断线或首次打开，连续 30 秒未连上 Wi-Fi 时切回蜂窝数据。个人热点开启时暂停。
 Author: A心如止水
@@ -534,6 +585,7 @@ SHA256: 9cb316f6496aed3ff97dd848daf285a9915a6c5f7876154808702d6969cdc85c
 Package: local.statusbar.hidevpn
 Name: 隐藏 VPN 图标
 Version: 1.0.0
+Icon: https://xrzs666.github.io/icons/local.statusbar.hidevpn.png
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
@@ -547,15 +599,15 @@ SHA1: ccb2be0fb5146e5d77c9f9aa15a75f36957e3535
 SHA256: 5cfe56d108690bfd9563762bc7bd511d01c4fcafb8083af40f4d450e90c600da
 
 Package: com.xrzs.spek.deb
-Name: Spek (Rootless)
+Name: Spek 音频分析与调音
 Version: 0.8.5-39
+Icon: https://xrzs666.github.io/icons/com.xrzs.spek.deb.png
 Architecture: iphoneos-arm64
 Section: Multimedia
 Maintainer: Spek iOS <spek@localhost>
 Depends: firmware (>= 15.0), uikittools
 Installed-Size: 13776
-Description: Spek audio analyzer and tuner for Rootless
- Standalone application with a home screen icon and sharing extension.
+Description: 查看音频频谱，使用调音器，支持从系统分享菜单导入文件。
 Filename: ./debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64.deb
 Size: 9433188
 MD5sum: db6699ea1e39b65f79a7c6d7cdf19e2d
@@ -565,6 +617,7 @@ SHA256: d2d393dd583b5fd400f143f05bbc9282e707c4900a1854cde12d59d28ffa7418
 Package: com.xrzs.reson432
 Name: 弦波 432
 Version: 2.1.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.reson432.png
 Architecture: iphoneos-arm64
 Section: Multimedia
 Author: A心如止水
@@ -581,6 +634,7 @@ SHA256: 66ddf5522a94403b8a8066d19ac37a9189a9f08436082e1f4d8d1e953cbf08aa
 Package: local.github.releasefix
 Name: GitHub 下载列表显示修复
 Version: 1.0.0
+Icon: https://xrzs666.github.io/icons/local.github.releasefix.png
 Architecture: iphoneos-arm64
 Maintainer: GHReleaseFix
 Section: Tweaks
@@ -592,9 +646,29 @@ MD5sum: b80069dc42d4e92f3f1f92ce87018eb1
 SHA1: 1709dbcd1656bf4d4fc2067e3b3c7c51b3a56dee
 SHA256: eb27b6fdbef0a8f66491f8c5440b41cc67071bd29d0694f29a7277d436038e95
 
+Package: com.xrzs.deck
+Name: 插件管理 Deck
+Version: 1.34-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.deck.png
+Architecture: iphoneos-arm64
+Installed-Size: 4166
+Author: A心如止水
+Maintainer: A心如止水
+Conflicts: com.xrzs666.deck
+Replaces: com.xrzs666.deck
+Section: Utilities
+Depends: firmware (>= 15.0), apt, dpkg
+Description: 管理已安装的插件、浏览软件源、离线备份安装包，支持通过 APT 卸载。
+Filename: ./debs/com.xrzs.deck_1.34-1_iphoneos-arm64.deb
+Size: 3828572
+MD5sum: c4de2ea75283d65f2201a43cdd47d453
+SHA1: 4542fcd1aeebc735c96e626efc00c943f0f419c1
+SHA256: ca34a61818b0a73d447bc6634cad48726c125dc662a6a63b6b4f59554a9938dc
+
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17 桌面歌词。适配 iOS 15 主屏和媒体进度，保留独立歌词源、逐字渐变及弦波 432 联动。
 Author: A心如止水
@@ -611,6 +685,7 @@ SHA256: 392087b7cb8e43f6543bae67cddf106c448637cdea8764b3c24f48a0d3b01f60
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.4-2
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: iOS 16–17 桌面歌词。修订弦波 432 跨应用显示、前后台判断和歌词交接诊断。可与弦波 1.2.2 配合使用。
 Author: A心如止水
@@ -627,6 +702,7 @@ SHA256: 44058fca3b2d2c933e056b9bc9a184fb09ee30aa552967e0a0bd82b38a24d5fb
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.3-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: iOS 16–17 桌面歌词。修复网易云渐变未完成就切句：逐字跟随末字，逐行和实时单句按节奏估算，保留每款播放器独立选源与校时。
 Author: A心如止水
@@ -643,6 +719,7 @@ SHA256: 8d4ad4ddd2ece60e47fd554766758121aedafdc386a817dd0e40e73483d8946a
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: iOS 16–17 桌面歌词。适配主屏场景切换及当前曲目读取，保留逐字渐变、下一句、QQ 多源匹配和五款播放器独立校时。需要支持加载桌面插件的环境。
 Author: A心如止水
@@ -659,6 +736,7 @@ SHA256: 69e8482684c1433525934bcb56e6e00dd55881318694d4504ed1b40181b4878e
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 2.0-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: QQ 音乐逐字唱完保持全亮，等下一句开始再切换。新增 QQ 与网易云社区逐字库、酷狗同步歌词，保留五款播放器独立校时。
 Author: A心如止水
@@ -675,6 +753,7 @@ SHA256: 6813f99ee197fc7c63f2d2112e4b9de825c6b1fbd2fb08ad6a711b9de82b142b
 Package: com.xrzs.lyricshome
 Name: 苹果音乐桌面歌词
 Version: 1.5-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.lyricshome.png
 Architecture: iphoneos-arm64
 Description: Apple Music、KA Music 与 Coda 悬浮歌词。修复星号播放器识别，适配 Coda 实时歌词与时间轴、分语种校时、逐字渐变、满宽和触摸穿透。
 Author: A心如止水
@@ -689,8 +768,9 @@ SHA1: b096cfc34cf81f4f657db81c3f5224160407d490
 SHA256: b92e1dc0d455e796ea10889af3199c1e5455eee3ab558dfeaef046ff0ed66696
 
 Package: com.xrzs.controlcenteroffset
-Name: ControlCenterOffset
+Name: 控制中心偏移
 Version: 2.4-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.controlcenteroffset.png
 Architecture: iphoneos-arm64
 Description: 控制中心偏移。iOS 15–17 支持整体移动、独立边距及叠加使用。iOS 16–17 的 iPhone 可恢复顶部状态栏，并单独开启横屏防遮挡。
 Maintainer: A心如止水
@@ -707,8 +787,9 @@ SHA1: f5da0510472e6d790c4f4ac7e05cf196812aff88
 SHA256: 0360ec49671d6537c6c24e8b3c15bdff84733dc271b948defff7a5cb55204c95
 
 Package: com.xrzs.controlcenteroffset
-Name: ControlCenterOffset
+Name: 控制中心偏移
 Version: 2.1-3
+Icon: https://xrzs666.github.io/icons/com.xrzs.controlcenteroffset.png
 Architecture: iphoneos-arm64
 Description: 控制中心偏移。可整体上下移动，或分别调整上下边距。支持实时示意、1 pt 微调及恢复原位。
 Maintainer: A心如止水
@@ -727,6 +808,7 @@ SHA256: 09ef3fa331be60e80c3c8b8effcb0fdee7e45cd1b5a4f93f94af810cb91dd74f
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17 测试版。翻转后平放、静止且顶部近距离遮挡才请求锁屏。支持只检测不锁屏。
 Author: A心如止水
@@ -743,6 +825,7 @@ SHA256: 621412da11f4685dd2488f22375f0567d164084fe4d6acf191218fe516de4069
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 1.0-2
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64
 Description: 亮屏时把手机屏幕朝下扣在桌面上自动锁屏，拿起不触发。在「设置」中可随时关闭。
 Author: A心如止水
@@ -759,6 +842,7 @@ SHA256: 7308b9404765d485f54784a38fdddfeafe42242a5917cc27c14cc358fbdae029
 Package: com.xrzs.facedownlock
 Name: 屏幕朝下自动锁屏
 Version: 1.0-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.facedownlock.png
 Architecture: iphoneos-arm64
 Description: 亮屏时把手机屏幕朝下扣在桌面上自动锁屏，拿起不触发。在「设置」中可随时关闭。
 Author: A心如止水
@@ -775,6 +859,7 @@ SHA256: c0de580f5e27e5a8ea43da3ebce9e2ae5580a3083cd77657063654321a1f77fd
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.gameswipeguard.png
 Architecture: iphoneos-arm64
 Description: 横屏游戏底部上滑两次返回桌面。支持 iOS 16–17，可手动添加越狱安装或重签的游戏。仅作用于已有的主屏上滑手势。
 Author: A心如止水
@@ -791,6 +876,7 @@ SHA256: 20bd7d17d042ece4240bae74624fa795fd64473e75747f5e5258d6535ac8de3c
 Package: com.xrzs.gameswipeguard
 Name: 横屏游戏防误触
 Version: 1.0-2
+Icon: https://xrzs666.github.io/icons/com.xrzs.gameswipeguard.png
 Architecture: iphoneos-arm64
 Description: 横屏游戏底部上滑两次返回桌面。自动识别游戏，也可在设置里单独开关。仅作用于已有的主屏上滑手势。
 Author: A心如止水
@@ -807,6 +893,7 @@ SHA256: 94f691d27aeb183aa67c3df2feccdee636579896392a09587d96b658e682e383
 Package: com.xrzs.volumeboost
 Name: 音量增强
 Version: 1.3-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.volumeboost.png
 Architecture: iphoneos-arm64
 Description: 全局外放 100%–200%，音乐、通知和铃声共同增强。保留独立媒体 1000% 和听筒 150%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，依赖系统音频服务加载，首次安装后请重启用户空间。
 Author: A心如止水
@@ -823,6 +910,7 @@ SHA256: bd4ee9855bc71339163dd078697a9228098fa796238f333949d616176e7c1bab
 Package: com.xrzs.volumeboost
 Name: 音量增强
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.volumeboost.png
 Architecture: iphoneos-arm64
 Description: 内置扬声器外放增益 100%–300%，支持响亮/自然、渐进增益、限幅和实测混音电平差。iOS 15–17 测试版，依赖系统音频服务加载，首次安装后请重启用户空间。
 Author: A心如止水
@@ -839,6 +927,7 @@ SHA256: 38bbe5b8fc5354923b26f4251ac3583841f1bfa558e14f2da8dbed749fb7060f
 Package: com.xrzs.netexclusion
 Name: 网络互斥
 Version: 1.1-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.netexclusion.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17，Wi-Fi 与蜂窝数据互斥，最后开启优先。开启 Wi-Fi 后 30 秒未连接，自动开数据并关闭 Wi-Fi；可在设置中停用回退。
 Author: A心如止水
@@ -855,6 +944,7 @@ SHA256: 22eb4049c37de9b48dd1205cb3d42bad74e54bd9a3e9af7cb492519d8c04133b
 Package: com.xrzs.netexclusion
 Name: 网络互斥
 Version: 1.0-1
+Icon: https://xrzs666.github.io/icons/com.xrzs.netexclusion.png
 Architecture: iphoneos-arm64
 Description: iOS 15–17，手动打开 Wi-Fi 关闭蜂窝数据，打开蜂窝数据关闭 Wi-Fi。最后一次开启优先，设置中启用。
 Author: A心如止水
