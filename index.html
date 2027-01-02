@@ -20,7 +20,7 @@ header{display:flex;align-items:center;gap:16px;margin:0 3px 24px}img{width:78px
 .pkgrow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:7px 10px;align-items:center}.pkgicon{display:inline-block;width:44px;height:44px;border-radius:22%;object-fit:cover;vertical-align:middle;box-shadow:0 0 0 1px #7b899320}.pkgrow>.info{font-size:12.5px;line-height:1.6}.archive .pkgicon{height:28px;width:28px;margin:0 9px 0 2px}.archive summary{line-height:32px}.pkgrow .meta strong{overflow-wrap:anywhere}.pkgrow .meta{row-gap:3px}.pkgrow .info i{padding:0}.pkgrow .options svg{display:none}.pkgrow .options a{min-width:44px}.pkgrow .options{gap:5px}
 @media(max-width:370px){.pkgrow{grid-template-columns:36px minmax(0,1fr) auto;column-gap:6px}.pkgrow .pkgicon{width:36px;height:36px}.pkgrow .meta .info{font-size:11px}.pkgrow .options a{padding:7px 6px}.archive .pkgicon{width:24px;height:24px;margin-right:6px}}
 </style>
-<style>.options a.get{min-height:44px;touch-action:manipulation}.get svg{pointer-events:none}.dlhelp{grid-column:1/-1;background:var(--pale);padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}.dlhelp button{display:block;padding:6px 0}.dlhelp input{width:100%;font-size:16px}</style></head>
+<style>.options a.get{min-height:44px;touch-action:manipulation}.get svg{pointer-events:none}.dlhelp{grid-column:1/-1;background:var(--pale);padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}.dlhelp button{display:block;padding:6px 0}.dlhelp input{width:100%;font-size:16px}</style><style>.dlhelp button{min-height:44px;touch-action:manipulation;text-align:left}.dlhelp textarea{margin-top:8px;width:100%;font:16px/1.35 -apple-system,sans-serif;padding:8px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;resize:vertical;-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}</style></head>
 <body><svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="arrow" viewBox="0 0 16 16"><path d="M8 2v8m-3-3 3 3 3-3M2.5 11v2a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"/></symbol></svg>
 <main>
 <header><img alt="" width="78" height="78" src="portrait.jpg"><div><small>xrzs / 软件源</small><h1>A心如止水</h1></div></header>
@@ -83,6 +83,18 @@ for(const link of document.querySelectorAll('a.get'))link.addEventListener('clic
  const url=link.href,copy=document.createElement('button'),note=document.createElement('div');
  copy.type='button';copy.textContent='复制下载直链';note.textContent='若未弹出下载提示，请复制直链到 Safari 打开。';
  box.replaceChildren(document.createTextNode(link.getAttribute('aria-label')),copy,note);link.closest('li').appendChild(box);
- copy.onclick=async()=>{try{await navigator.clipboard.writeText(url);copy.textContent='已复制直链';note.textContent='请粘贴到 Safari 地址栏打开。'}catch(e){const field=document.createElement('input');field.value=url;field.readOnly=true;note.replaceChildren('请长按复制下方地址：',field);field.focus();field.select()}};
+ const field=document.createElement('textarea');field.readOnly=true;field.rows=3;field.value=url;field.setAttribute('aria-label','安装包下载直链');field.hidden=true;box.appendChild(field);
+ let serial=0;
+ function selectURL(){field.focus();field.select();field.setSelectionRange(0,url.length)}
+ field.onclick=selectURL;
+ copy.onclick=function(event){
+  event.preventDefault();event.stopPropagation();const id=++serial;
+  field.hidden=false;copy.textContent='正在复制…';note.textContent='也可以长按下方直链复制。';
+  function done(){if(id!==serial)return;copy.textContent='✓ 已复制下载直链';note.textContent='请粘贴到 Safari 地址栏打开。'}
+  function manual(){if(id!==serial)return;copy.textContent='重新复制直链';note.textContent='未能确认自动复制，请长按下方地址，选择「复制」。'}
+  try{selectURL();if(document.execCommand('copy')){done();return}}catch(e){}
+  const timer=setTimeout(manual,1200);
+  try{navigator.clipboard.writeText(url).then(()=>{clearTimeout(timer);done()},()=>{clearTimeout(timer);manual()})}catch(e){clearTimeout(timer);manual()}
+ };
 });
 </script></body></html>
