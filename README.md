@@ -6,9 +6,9 @@
 
 | 插件 | 版本 | 包内系统要求 | RootHide | 普通无根 |
 | --- | --- | --- | --- | --- |
-| <img src="icons/com.xrzs.lyricshome.png" width="28" alt=""> 苹果音乐桌面歌词 | 2.6-1 | iOS 15–17 | [隐根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64.deb) |
-| <img src="icons/com.xrzs.controlcenteroffset.png" width="28" alt=""> 控制中心偏移 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64.deb) |
-| <img src="icons/com.xrzs.facedownlock.png" width="28" alt=""> 屏幕朝下自动锁屏 | 2.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64.deb) |
+| <img src="icons/com.xrzs.lyricshome.png" width="28" alt=""> 苹果音乐桌面歌词<br>感谢wkk提供技术支持。 | 2.6-1 | iOS 15–17 | [隐根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.lyricshome_2.6-1_iphoneos-arm64.deb) |
+| <img src="icons/com.xrzs.controlcenteroffset.png" width="28" alt=""> 控制中心偏移<br>感谢wkk提供技术支持。 | 2.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.controlcenteroffset_2.5-1_iphoneos-arm64.deb) |
+| <img src="icons/com.xrzs.facedownlock.png" width="28" alt=""> 屏幕朝下自动锁屏<br>感谢wkk提供技术支持。 | 2.1-1 | iOS 15–17 | [隐根](debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.facedownlock_2.1-1_iphoneos-arm64.deb) |
 | <img src="icons/com.xrzs.gameswipeguard.png" width="28" alt=""> 横屏游戏防误触 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.gameswipeguard_1.2-1_iphoneos-arm64.deb) |
 | <img src="icons/com.xrzs.volumeboost.png" width="28" alt=""> 音量增强 | 1.4-1 | iOS 15–17 | [隐根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.volumeboost_1.4-1_iphoneos-arm64.deb) |
 | <img src="icons/com.xrzs.netexclusion.png" width="28" alt=""> 网络互斥 | 1.2-1 | iOS 15–17 | [隐根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.netexclusion_1.2-1_iphoneos-arm64.deb) |
@@ -16,7 +16,7 @@
 | <img src="icons/com.xrzs.spek.deb.png" width="28" alt=""> Spek 音频分析与调音<br>查看音频频谱，使用调音器，支持从系统分享菜单导入文件。 | 0.8.5-39 | iOS 15.0 起 | [隐根](debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.spek.deb_0.8.5-39_iphoneos-arm64.deb) |
 | <img src="icons/com.xrzs.reson432.png" width="28" alt=""> 弦波 432 | 2.1.5-1 | iOS 15–17 | [隐根](debs/com.xrzs.reson432_2.1.5-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.reson432_2.1.5-1_iphoneos-arm64.deb) |
 | <img src="icons/local.github.releasefix.png" width="28" alt=""> GitHub 下载列表显示修复<br>修复 GitHub 发布页不显示下载文件列表的问题，适用于 iOS 版 Safari、Chrome 和 Edge。 | 1.0.0 | iOS 15.0 起 | [隐根](debs/local.github.releasefix_1.0.0_iphoneos-arm64e.deb) | [无根](debs/local.github.releasefix_1.0.0_iphoneos-arm64.deb) |
-| <img src="icons/com.xrzs.deck.png" width="28" alt=""> 插件管理 Deck<br>管理已安装的插件、浏览软件源、离线备份安装包，支持通过 APT 卸载。 | 1.34-1 | iOS 15.0 起 | [隐根](debs/com.xrzs.deck_1.34-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.deck_1.34-1_iphoneos-arm64.deb) |
+| <img src="icons/com.xrzs.deck.png" width="28" alt=""> 插件管理 Deck<br>感谢wkk提供技术支持。<br>管理已安装的插件、浏览软件源、离线备份安装包，支持通过 APT 卸载。 | 1.34-1 | iOS 15.0 起 | [隐根](debs/com.xrzs.deck_1.34-1_iphoneos-arm64e.deb) | [无根](debs/com.xrzs.deck_1.34-1_iphoneos-arm64.deb) |
 
 ## 历史版本
 
